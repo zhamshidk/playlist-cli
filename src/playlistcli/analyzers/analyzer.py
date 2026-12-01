@@ -23,7 +23,6 @@ class Playlist:
 
     def __len__(self) -> int:
         """Возвращает количество треков."""
-
         return len(self._tracks)
     
     def __iter__(self):
