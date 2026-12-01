@@ -39,7 +39,7 @@ playlist-cli/
 Установка дополнительных python библиотек не требуется
 
 Клонируете репозиторий и переходите в его папку:
-    git clone "ссылка которая буде"
+    git clone https://github.com/zhamshidk/playlist-cli
     cd playlist-cli
 
 5. Примеры запуска
@@ -106,3 +106,4 @@ playlist-cli/
 
 Автор: Курбанов Жамшид
 Группа: ИТ-1
+GitHub: https://github.com/zhamshidk/playlist-cli
