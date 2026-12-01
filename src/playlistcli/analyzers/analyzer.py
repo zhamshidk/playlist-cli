@@ -25,6 +25,10 @@ class Playlist:
         """Возвращает количество треков."""
 
         return len(self._tracks)
+    
+    def __iter__(self):
+        """Позволяет перебирать треки в цикле for."""
+        return iter(self._tracks)
 
     def __str__(self) -> str:
         """Возвращает текстовое представление плейлиста."""
