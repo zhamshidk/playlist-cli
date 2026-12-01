@@ -38,7 +38,15 @@ def parse_arguments():
                         metavar=("MIN", "MAX"),
                         help="Диапазон BPM")
 
-    return parser.parse_args()
+    args = parser.parse_args()
+
+    if args.bpm_range and args.bpm_range[0] > args.bpm_range[1]:
+        parser.error("Минимальный BPM не может быть больше максимального")
+
+    if args.max_duration is not None and args.max_duration < 0:
+        parser.error("Максимальная длительность не может быть отрицательной")
+    
+    return args
 
 
 def main() -> int:
